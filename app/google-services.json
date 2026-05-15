@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "235547068994",
+    "project_id": "kreeda-ankana-c7d6f",
+    "storage_bucket": "kreeda-ankana-c7d6f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:235547068994:android:2e5bdc38ec3e8bca6e7bdb",
+        "android_client_info": {
+          "package_name": "kreedaankana.appname.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXkQzhy18AWI3-MgGsxTVSztSAKfc32ng"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

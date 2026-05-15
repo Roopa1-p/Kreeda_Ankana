@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kreeda Ankana</string>
+    <string name="app_tagline">Rural Sports Ground Management</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="team_name">Team Name</string>
+    <string name="captain_name">Captain Name</string>
+    <string name="village_name">Village Name</string>
+    <string name="book_ground">Book Ground</string>
+    <string name="challenge_board">Challenge Board</string>
+    <string name="score_wall">Score Wall</string>
+    <string name="my_team">My Team</string>
+    <string name="notifications">Notifications</string>
+    <string name="select_date">Select Date</string>
+    <string name="select_time">Select Time Slot</string>
+    <string name="confirm_booking">Confirm Booking</string>
+    <string name="post_challenge">Post Challenge</string>
+    <string name="accept_challenge">Accept Challenge</string>
+    <string name="decline_challenge">Decline</string>
+    <string name="match_result">Match Result</string>
+    <string name="error_empty_email">Email cannot be empty</string>
+    <string name="error_empty_password">Password must be at least 6 characters</string>
+    <string name="error_slot_booked">This slot is already booked. Please choose another time.</string>
+    <string name="slot_available">Available</string>
+    <string name="slot_booked">Booked</string>
+    <string name="slot_mine">My Slot</string>
+    <string name="village_champions">Made for Village Champions</string>
+</resources>

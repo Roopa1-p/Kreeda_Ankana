@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Background -->
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M0,0h108v108h-108z"/>
+    <!-- Stadium arc -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M20,70 A34,34 0 0,1 88,70 L88,80 A44,44 0 0,0 20,80 Z"/>
+    <!-- Ground lines -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M20,70 L88,70"
+        android:strokeColor="#81C784"
+        android:strokeWidth="2"/>
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M54,70 L54,40"
+        android:strokeColor="#81C784"
+        android:strokeWidth="2"/>
+    <!-- Trophy icon -->
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M40,30 h28 v16 a14,14 0 0,1 -28,0 Z"/>
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M48,56 v6 h12 v-6"/>
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M43,62 h22 v4 h-22 z"/>
+    <!-- Handles -->
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M40,32 a6,6 0 0,0 0,12"
+        android:strokeWidth="3"
+        android:strokeColor="#FFD600"/>
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M68,32 a6,6 0 0,1 0,12"
+        android:strokeWidth="3"
+        android:strokeColor="#FFD600"/>
+</vector>
